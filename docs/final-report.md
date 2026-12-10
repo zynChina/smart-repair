@@ -2,8 +2,8 @@
 
 ## 1. 交付信息
 - 共同仓库：https://github.com/zynChina/smart-repair （私有）
-- 正式网站：部署完成后补充（Vercel Production，来源 main）
-- 最终发布 PR：见仓库 Pull Requests 中 `work → main` 一条
+- 正式网站：https://smart-repair-pink.vercel.app （Vercel Production，来源 main）
+- 最终发布 PR：https://github.com/zynChina/smart-repair/pull/10
 - 部署版本：以 main 最后一次合并提交为准
 
 ## 2. 两人贡献与互审
