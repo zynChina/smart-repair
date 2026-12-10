@@ -6,3 +6,4 @@
 - B：数据与 AI
 
 技术栈：Next.js + Tailwind CSS + Supabase + Vercel。
+\nA 负责：页面结构、报修表单、列表与详情、状态按钮、部署上线。
