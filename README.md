@@ -19,3 +19,7 @@
 1. 在 Supabase SQL Editor 执行 `supabase/schema.sql`。
 2. `.env.local` 填 `NEXT_PUBLIC_SUPABASE_URL` 与 `NEXT_PUBLIC_SUPABASE_ANON_KEY`（只用 anon，不用 service_role）。
 3. 两个测试账号的 `app_metadata.group_id` 必须相同（group-01），同组才能互看。
+
+## AI 建议
+`POST /api/suggest` 接收 `{ repairId }`，用登录用户 token 读这条报修，再调用 Pollinations 的 OpenAI 兼容接口生成 3 条建议，写回 `repairs.ai_suggestions`。
+接口不信任前端传入的 group_id，权限完全交给 Supabase RLS；未登录 401，无权访问 403。
