@@ -116,6 +116,13 @@ export default function HomePage() {
       </section>
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex gap-2">
+          {['all', 'pending', 'processing', 'done'].map((key) => (
+            <button key={key} onClick={() => setFilter(key)} className={`btn ${filter === key ? 'bg-[#1f2937] text-white' : 'border border-black/10 bg-white'}`}>
+              {key === 'all' ? '全部' : STATUS_MAP[key].label}
+            </button>
+          ))}
+        </div>
         <button className="btn-primary" onClick={() => setShowForm((v) => !v)}>{showForm ? '收起表单' : '+ 提交报修'}</button>
       </div>
 
