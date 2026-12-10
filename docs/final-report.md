@@ -1,7 +1,7 @@
 # 智能报修小助手 · 最终报告
 
 ## 1. 交付信息
-- 共同仓库：https://github.com/zynChina/smart-repair （私有）
+- 共同仓库：https://github.com/zynChina/smart-repair （公开，可直接访问）
 - 正式网站：https://smart-repair-pink.vercel.app （Vercel Production，来源 main）
 - 最终发布 PR：https://github.com/zynChina/smart-repair/pull/10
 - 部署版本：以 main 最后一次合并提交为准
