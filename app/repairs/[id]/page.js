@@ -94,6 +94,29 @@ export default function RepairDetailPage() {
         </div>
       </section>
 
+      <section className="card mt-5 p-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-lg font-semibold">AI 排查建议</h2>
+            <p className="mt-1 text-sm text-black/50">根据这条报修的设备和故障描述生成，建议仅供参考，不指导带电拆机。</p>
+          </div>
+          <button onClick={generateSuggestions} disabled={aiBusy} className="btn-primary">{aiBusy ? '正在生成…' : items.length ? '重新生成' : '获取排查建议'}</button>
+        </div>
+        {aiError && <p className="mt-4 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{aiError}（原报修和已有建议已保留，可稍后重试）</p>}
+        {items.length > 0 ? (
+          <ol className="mt-5 space-y-3">
+            {items.map((item, index) => (
+              <li key={index} className="rounded-xl bg-black/[0.02] p-4">
+                <p className="font-medium">{index + 1}. {item.title}</p>
+                <p className="mt-1 text-sm text-black/65">{item.detail}</p>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <p className="mt-5 text-sm text-black/40">还没有建议，点右上角按钮生成。</p>
+        )}
+        <p className="mt-4 text-xs text-black/35">建议已跟随报修保存，刷新或同组另一账号打开同一单仍能看到。</p>
+      </section>
     </main>
   );
 }
