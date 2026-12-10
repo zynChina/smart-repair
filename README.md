@@ -9,3 +9,8 @@
 \nA 负责：页面结构、报修表单、列表与详情、状态按钮、部署上线。
 \nB 负责：Supabase 建表与权限、登录与同组共享、AI 生成与建议保存。
 \nB 负责：Supabase 建表与权限、登录与同组共享、AI 生成与建议保存。
+
+## 最小框架
+- Next.js 14/15 App Router + Tailwind CSS，页面在 `app/`。
+- 当前只有示例数据，明确标注“尚未接数据库、未接 AI”。
+- 运行：`npm install && npm run dev`。
