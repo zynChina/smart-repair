@@ -5,6 +5,7 @@
 - 正式网站：https://smart-repair-pink.vercel.app （Vercel Production，来源 main）
 - 最终发布 PR：https://github.com/zynChina/smart-repair/pull/10
 - 部署版本：以 main 最后一次合并提交为准
+- 后端说明：原 Supabase 免费项目长期未用被回收，2026-12-31 通过 Vercel Marketplace 重新接入 Supabase（新加坡区域），重跑建表脚本、重建两个测试账号并更新环境变量，代码未改，复测见 docs/test-record.md
 
 ## 2. 两人贡献与互审
 | 成员 | 功能 PR | 对方检查结果 |
@@ -26,7 +27,7 @@
 **反馈二（数据阶段）：**
 > 未登录必须不能读写，不能只靠页面隐藏按钮；请用 RLS 和两个真实测试账号验证。
 
-影响：b-data 改为 anon key + RLS，A/B 两个账号真实验证互读，anon 直连返回 42501。
+影响：b-data 改为 anon key + RLS，A/B 两个账号真实验证互读；匿名直连读不到任何数据、匿名新增返回 42501。
 
 ## 4. 协作文档
 - 分工卡：`docs/team-plan.md`
